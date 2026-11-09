@@ -14,7 +14,7 @@
   "userConfig": {
     "api_key": {
       "title": "GitHubCard API key",
-      "description": "From https://githubcard.com/dashboard (starts with ghc_live_). Needed to create cards; browsing templates works without it.",
+      "description": "A ghc_live_ key from the Dashboard page after signing in at https://githubcard.com. Needed to create cards; browsing templates works without it.",
       "type": "string",
       "sensitive": true,
       "required": false

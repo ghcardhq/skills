@@ -35,7 +35,8 @@ Or inside Claude Code: `/plugin marketplace add ghcardhq/skills`, then
 `/plugin install githubcard@githubcard`.
 
 If you configure a **GitHubCard API key** when enabling the plugin, create a
-free one at [githubcard.com/dashboard](https://githubcard.com/dashboard). It is
+free one on the Dashboard page after signing in at
+[githubcard.com](https://githubcard.com). It is
 stored as a secret and sent only to `githubcard.com`. You can skip it and still
 browse templates, palettes, and components. Card creation needs the key.
 

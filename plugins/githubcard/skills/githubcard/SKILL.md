@@ -21,7 +21,7 @@ For the hosted editor, API keys, templates, and MCP setup, see
    will use it again; do not install global packages without asking.
 2. Check auth: `ghcard auth status --json`.
    - Exit code 3 / `NO_API_KEY` or `UNAUTHORIZED`: the user needs a key from
-     https://githubcard.com/dashboard. Ask them to run
+     the Dashboard page after signing in at https://githubcard.com. Ask them to run
      `ghcard auth login` themselves, or to set `GHCARD_API_KEY`.
      Never ask the user to paste the key into the chat, and never echo,
      log, or write a key into a file in the repository.
