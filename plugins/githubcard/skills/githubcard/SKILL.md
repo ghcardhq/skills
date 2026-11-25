@@ -138,15 +138,22 @@ sharing it, since layout problems only show in the render.
   `hand-drawn`, `editorial`, or `poster`); the server fills the star data.
   The curve and any numbers you write into `text` layers are a snapshot
   from the moment of creation, so check the current numbers first.
-- `--format png --output card.png` saves the published image. Open it and
-  check for clipped text, overlaps and empty areas; adjust the design and
-  create again (each version is a new card).
+- `--format png --output card.png` saves the published image. For visual review before publishing, follow the preview workflow below.
 
 To change an existing card: `ghcard design get <card-id> -o design.json`,
 edit, and publish again (this creates a new card; the old link keeps
 working until deleted). Keep each layer's `id` unique and its `type` from
 `ghcard components`. `ghcard open <card-id> --print` gives the web editor
 link if the user would rather drag things around themselves.
+
+**Preview before publishing** when the user wants to check the layout. Check whether
+`ghcard --help` lists `preview` or the connected MCP server offers `preview_card`.
+Validate the design first. Then use
+`ghcard preview <subject> --design design.json -o preview.png` or call `preview_card` with the same subject and design. Inspect the
+PNG for cropped text, overlaps, and empty space. Each successful preview uses one
+daily card unit and creates no card or public link. Publish the chosen design with
+`create` only when requested. If this CLI or server lacks preview, explain that
+limitation before using a publish operation for visual review.
 
 **Download the image** instead of linking it:
 `ghcard create octocat --format png --output card.png --json`.
