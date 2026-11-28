@@ -15,8 +15,8 @@ For the hosted editor, API keys, templates, and MCP setup, see
 ## Before you start
 
 1. Check the CLI is installed: `ghcard --version` (this skill is written for
-   0.2.1 or later). If it is missing and Node.js 20+ is available, run it
-   through a pinned npx fallback: replace `ghcard` with `npx -y @ghcardhq/ghcard@0.2.1` in
+   0.3.0 or later). If it is missing and Node.js 20+ is available, run it
+   through a pinned npx fallback: replace `ghcard` with `npx -y @ghcardhq/ghcard@0.3.0` in
    every command below. Suggest `npm install -g @ghcardhq/ghcard` to the user if they
    will use it again; do not install global packages without asking.
 2. Check auth: `ghcard auth status --json`.
